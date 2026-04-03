@@ -116,6 +116,8 @@ export function HeaderUserMenu() {
                 error?: string;
             };
 
+            
+
             broadcastLogout();
 
             if (data.logoutUrl) {

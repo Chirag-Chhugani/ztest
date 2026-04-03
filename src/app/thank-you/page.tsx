@@ -10,7 +10,7 @@ export default function ThankYouPage() {
   const router = useRouter();
   const [countdown, setCountdown] = useState(3);
   
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:5174';
+  const baseUrl = process.env.NEXTAUTH_URL || 'http://localhost:5174';
 
   useEffect(() => {
     const timer = setInterval(() => {
